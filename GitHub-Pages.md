@@ -1,3 +1,7 @@
+### Hosting your webpage
+
+It isn't enough to simply create a webpage on GitHub. You must deploy your webpage to a web host that is connected to the internet. You could deploy a web page to a simple host, or as your web pages become more dynamic, you can use services like Heroku.
+
 GitHub Pages allow you to serve a static site from a repository.
 
 ### :keyboard: Activity: Enable GitHub Pages
