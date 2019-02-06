@@ -26,3 +26,11 @@ In the first field, type a commit message. The commit message should briefly tel
 - Keep your commit messages to 50 characters or less. Add extra detail in the extended description window if necessary. This is located just below the subject line.
 - Use active voice. For example, "add" instead of "added" and "merge" instead of "merged".
 - Think of your commit as expressing intent to introduce a change.
+
+Now that you’ve created a commit, it’s time to share your proposed change through a pull request! Where issues encourage discussion with other contributors and collaborators on a project, pull requests help you share your changes, receive feedback on them, and iterate on them until they’re perfect!
+
+## Pull requests
+
+Let’s think back to the GitHub flow again. You have created a branch, added a file, and committed the file to your branch. Now it’s time to collaborate on your file with others. This collaboration happens in a pull request. Check out this video to learn more:
+
+:tv: [Video: Introduction to pull requests](https://youtu.be/kJr-PIfLDl4)
