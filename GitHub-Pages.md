@@ -10,3 +10,5 @@ GitHub Pages allow you to serve a static site from a repository.
 1. Scroll down to the "GitHub Pages" section
 1. From the "Source" drop down, select **master branch**
 1. Click **Save**
+
+Web hosts (and GitHub Pages) look for a file titled `index.html` and serve that up. Since there's no `index.html` file in our repository, GitHub Pages displays the contents of the README by default. Let's change this by adding the `index.html` file to our repository.
