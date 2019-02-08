@@ -39,3 +39,6 @@ The app you've just installed is concerned with one action: changing the title o
 1. To the right of the pull request title, click the **Edit** button
 1. Add `WIP` to the beginning of the title
 1. Click **Save**
+
+## Request Info app
+When a user opens an empty issue or pull request, the Request Info app will do exactly that -- request some more information.
