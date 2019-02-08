@@ -43,4 +43,12 @@ The app you've just installed is concerned with one action: changing the title o
 ## Request Info app
 When a user opens an empty issue or pull request, the Request Info app will do exactly that -- request some more information.
 
+## APIs and Webhooks
+APIs and Webhooks go hand in hand, but the distinction between them is important.
+
+- Webhooks are specific "noise" interpreters. They listen for specific events to occur as their trigger.
+- When an event is triggered, the vastly more detailed GitHub API gives the bot an excessive amount of information (as a payload). The bot takes this payload, alters it slightly, and hands it back to GitHub's API, which delivers the change back to your repository.
+- The GitHub API can send information that makes changes to the platform, but only when prompted via webhook.
+- The GitHub API _and_ GitHub's webhooks are both key components of GitHub Apps.
+
 Webhooks allow you to build or set up GitHub Apps which subscribe to certain events on GitHub. When one of those events is triggered, an HTTP POST payload response is sent to the webhook's configured URL.
