@@ -5,7 +5,7 @@ GitHub Apps allow you to change GitHub's surface-level functionality through web
 
 Please note that GitHub Apps are very different from OAuth Apps. These have a different installation flow and have different rules around how they handle their data and access. If you'd like to learn more, check out the documentation on [the differences between GitHub and OAuth Apps](https://developer.github.com/apps/differences-between-apps/).
 
-## Step 1: Get familiar with GitHub Apps
+## Get familiar with GitHub Apps
 
 To learn more about GitHub Apps, you will install two on this repository. Make sure to install the apps on **this** repository only. Don't apply them to everything you have access to.
 
@@ -13,3 +13,29 @@ To learn more about GitHub Apps, you will install two on this repository. Make s
 
 1. Install the <a href="https://probot.github.io/apps/wip/" target="_blank">WIP app</a> to this repository
 1. Install the <a href="https://probot.github.io/apps/request-info/" target="_blank">Request Info app</a> to this repository
+
+## Triggering GitHub Apps
+
+Actions that a person or tool takes on GitHub can be used to trigger events. Creating an issue, making a commit, or leaving a comment, to name a few, are logged on GitHub. If GitHub doesn't use it, it can still be useful to other applications.
+
+When you install an app, you give the app permission to receive some of this data from GitHub. That data allows the apps to react in ways that are useful to you. You can also allow the app to send information back, or change information completely.
+
+It's important to mention that GitHub Apps are not people. You can't interact with them by doing things like using an @mention, or assigning them to review your work. On the other hand, they can do things that humans can't - like crunch big data, piece together networks of information and find bugs or errors that people wouldn't.
+
+## App components
+
+An app is like a home security system. It's equipped to watch your house at all times, but only notifies you for specific criteria.
+
+Just like a home security system, a GitHub App only watches for specific actions, and then responds in predetermined ways.
+
+## Trigger the WIP app
+
+**WIP** is a common abbreviation to mean **work in progress**.
+
+The app you've just installed is concerned with one action: changing the title of a pull request. Let's test it out and see what the result is by updating the title of this pull request.
+
+### :keyboard: Activity: Test the app by editing the pull request title
+
+1. To the right of the pull request title, click the **Edit** button
+1. Add `WIP` to the beginning of the title
+1. Click **Save**
