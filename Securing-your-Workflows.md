@@ -46,3 +46,20 @@ Use GitHub's security alerts to identify a vulnerable NPM dependency.
 1. On the left hand navigation bar, click **Dependency graph**
 1. Scroll down until you see a yellow bar highlighting the dependency named `debug`, and click on the right hand side of the yellow `debug` section
 1. Take note of the suggested version
+
+## Update the dependency
+
+Next, we'll go through the GitHub Flow to make some changes.
+
+> _Note: Before doing this with real world code, make sure that the upgraded package works with your code. Good unit tests and CI (continuous integration) will help you update with confidence._
+
+## Updating dependency versions
+
+Now that you know the recommended version, it's time to edit the `package.json` file. You'll upgrade the package to a non-vulnerable version.
+
+### :keyboard: Activity: Update the `package.json` file
+
+1. Within this pull request, go to **Files changed**
+1. Click the pencil in the right upper corner to edit the `package.json` file
+1. Fix the vulnerability by updating to the latest version of the dependency that you took note of earlier
+1. Scroll down, and commit your change
