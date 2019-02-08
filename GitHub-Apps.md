@@ -52,3 +52,18 @@ APIs and Webhooks go hand in hand, but the distinction between them is important
 - The GitHub API _and_ GitHub's webhooks are both key components of GitHub Apps.
 
 Webhooks allow you to build or set up GitHub Apps which subscribe to certain events on GitHub. When one of those events is triggered, an HTTP POST payload response is sent to the webhook's configured URL.
+
+### Probot & GitHub Apps
+
+[Probot](https://probot.github.io/) is the basis of some of the coolest GitHub Apps out there. Most Probot Apps are already hosted, easy to install, and easy to discover. Probot is a framework to help you build GitHub Apps while using Node.js.
+
+Want to learn more about Probot and GitHub Apps? Below are a few resources that will help you along your journey:
+- [Probot Apps](https://probot.github.io/apps/)
+- [Probot documentation](https://probot.github.io/docs/)
+- [GitHub API documentation](https://developer.github.com/webhooks)
+- [GitHub Marketplace](https://github.com/marketplace)
+
+Here are some great examples of other Probot Apps:
+- **[Stale](https://probot.github.io/apps/stale/)**: Closes issues and pull requests that have been around for a bit too long without activity
+- **[Delete merged branch](https://probot.github.io/apps/delete-merged-branch/)**: After a merge, deletes the branch
+- **[First timers](https://probot.github.io/apps/first-timers/)**: Creates an issue to help onboard new open source contributors to your community
