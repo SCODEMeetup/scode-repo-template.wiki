@@ -42,3 +42,5 @@ The app you've just installed is concerned with one action: changing the title o
 
 ## Request Info app
 When a user opens an empty issue or pull request, the Request Info app will do exactly that -- request some more information.
+
+Webhooks allow you to build or set up GitHub Apps which subscribe to certain events on GitHub. When one of those events is triggered, an HTTP POST payload response is sent to the webhook's configured URL.
