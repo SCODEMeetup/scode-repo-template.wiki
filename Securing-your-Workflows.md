@@ -63,3 +63,13 @@ Now that you know the recommended version, it's time to edit the `package.json` 
 1. Click the pencil in the right upper corner to edit the `package.json` file
 1. Fix the vulnerability by updating to the latest version of the dependency that you took note of earlier
 1. Scroll down, and commit your change
+
+## Taking advantage of the `.gitignore` file for security
+
+From time to time, there are files you don't want Git to check in to GitHub. You may want to ignore files that contain sensitive credentials or information which should not be pushed to your repository. There are a few ways to tell Git which files to ignore.
+
+### Ignoring files
+
+Git uses a file called `.gitignore` to decide which files and directories to ignore when committing.  Keep files containing sensitive data, like configuration or `env` files, out of your repositories. This is one way to promote security best practices.
+
+The `.gitignore` file can, and should, be committed into your repository.  By sharing this file and making it part of your code, it will also help others. Other users that contribute to the repository will also avoid committing sensitive data. There are many examples of `.gitignore` files available for you to use in your own repositories. You can find them in the [gitignore](https://github.com/github/gitignore) repository.
