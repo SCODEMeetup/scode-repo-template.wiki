@@ -34,3 +34,15 @@ Now that you’ve created a commit, it’s time to share your proposed change th
 Let’s think back to the GitHub flow again. You have created a branch, added a file, and committed the file to your branch. Now it’s time to collaborate on your file with others. This collaboration happens in a pull request. Check out this video to learn more:
 
 :tv: [Video: Introduction to pull requests](https://youtu.be/kJr-PIfLDl4)
+
+## Pull Requests Reviews 101
+
+Reviewing a pull request is an opportunity to examine another contributor's changes. While reviewing a pull request, you can extrapolate how someone else solved a problem. It's an awesome opportunity to learn more about how the code works and how others solve problems. Reviewing a pull request is a great learning opportunity!
+
+## Add assignees for issues and pull requests
+
+Assignees on issues and pull requests let other team members know who is responsible. The assignee oversees the issue or pull request in an accessible and visible way.
+
+### :keyboard: Activity: Assign yourself to this issue
+
+1. On the right side of the screen, click the `assign yourself` text under the **Assignees** section
