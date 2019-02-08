@@ -36,7 +36,7 @@ GitHub receives a notification of a newly-announced vulnerability. Next, we chec
 
 **GitHub never publicly discloses identified vulnerabilities for any repository.**
 
-## Step 2: Find this repository's vulnerable dependencies
+## Find this repository's vulnerable dependencies
 
 Use GitHub's security alerts to identify a vulnerable NPM dependency.
 
