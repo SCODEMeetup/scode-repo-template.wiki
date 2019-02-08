@@ -5,7 +5,7 @@ A secure repository is important for many reasons.
 - Enforces secure development best practices
 - Guards against unintended access rights permissions
 
-In this course you will learn how to:
+In this Wiki you will learn how to:
 
 - Opt-in to vulnerability alerts for private repositories
   - _Note: These security settings are default for public repositories that are not forks._
