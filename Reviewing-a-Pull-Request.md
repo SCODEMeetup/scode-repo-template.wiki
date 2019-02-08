@@ -116,7 +116,7 @@ If you could check out this code for me and tell me what is wrong, that would be
 
 ## Requesting changes
 
-Although you may want to leave short comments like: 👍, 👎🏽, awesome!, or no; these don't give the author much detail. Provide comments **like the following** to enable the author of the pull request to respond:
+Although you may want to leave short comments like: 👍, 👎, awesome!, or no; these don't give the author much detail. Provide comments **like the following** to enable the author of the pull request to respond:
 
 - This looks like it’ll be helpful to our users, but I’m not sure about the flow. I also have some concerns about the efficiency of these queries.
 - Although this feature might be useful, do we have any data that identifies that our users need it?
