@@ -20,3 +20,13 @@ The tools that will work best for your project depend on many factors, including
 - Packaging and delivery goals
 
 All projects have different needs, ranging from standard unit tests to custom configuration. Version control is an important part of secure collaboration for code. Configuration as code adds the benefits of Git version control for test and build environments.
+
+## What is Continuous Deployment?
+
+**Continuous Deployment**, or **CD**, is an extended step that builds from the automation in CI. CD is automation at various stages, deploying new changes to the different environment.
+
+The goal of CD is to reduce the time it takes to finish a project. Automation provides shorter feedback loops. This could look like faster testing cycles, or faster deployment and user feedback.
+
+There are several ways to deploy your code changes. For this repository, we'll deploy with GitHub Pages. If you'd like to learn more about GitHub Pages, there are a [few learning lab courses](https://lab.github.com/courses?tag=GitHub%20Pages) you might be interested in.
+
+When deploying with GitHub Pages, you can choose to deploy from several locations. 
