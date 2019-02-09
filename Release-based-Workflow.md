@@ -96,3 +96,12 @@ Using the GitHub flow, make your update, and open a pull request with `release-v
 1. Open a pull request with `release-v1.0` as the `base` branch, and your new branch as `compare`.
 1. Fill in the pull request template to describe your changes.
 1. Add the pull request to the project board, using the **Projects** section on the right side of the pull request.
+
+## Release branches and `master`
+
+You should open a pull request between your release branch and master as early as possible. It might be open for a long time, and that's okay.  The pull request corresponds to the work in the project board.
+
+The pull request description should:
+- Include a brief description of the pull request
+- Include a task list of expected features
+- Propose a ship date
