@@ -1,3 +1,9 @@
+## The GitHub flow
+
+![github-flow](https://user-images.githubusercontent.com/6351798/48032310-63842400-e114-11e8-8db0-06dc0504dcb5.png)
+
+The [GitHub Flow](https://guides.github.com/introduction/flow/) is a lightweight, branch-based workflow for projects with regular deployments.
+
 People use different workflows to contribute to software projects, but the simplest and most effective way to contribute on GitHub is the GitHub flow.
 
 :tv: [Video: Understanding the GitHub flow](https://www.youtube.com/watch?v=PBI2Rz-ZOxU)
