@@ -163,3 +163,11 @@ Let's now change our recently automated release from _draft_ to _latest release_
 When bugs come up after you release a version, you'll need to address them.
 
 Create a branch(bug-fix), pull request, and suggested a fix. The suggested change will be merged into the master branch. Later we will `cherry-pick` the hotfix commits into the release branch.
+
+## Approve the backport pull request
+
+If you have previous release branches that are impacted by this bug, you might need to make a few retroactive pull requests. Generally, we do this by using [`git cherry-pick`](https://git-scm.com/docs/git-cherry-pick) to apply just those commits that should be backported.
+
+In our case, no new changes have been merged into master since we shipped our hotfix, so we can merge the entire branch as is. 
+
+### :keyboard: Activity: Backport the hotfix to release v1.0
