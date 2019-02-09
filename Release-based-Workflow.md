@@ -123,4 +123,36 @@ The Release Drafter updates releases, so it requires write access to this reposi
 ### :keyboard: Activity: Install the Release Drafter GitHub app
 
 1. Install the <a href="https://probot.github.io/apps/release-drafter/" target="_blank">Release Drafter GitHub app</a> to this repository **only**.
-1. Open a [new pull request] with `base: release-v1.0` and `compare: config-release-drafter`. This will add the configuration file for Release Drafter to this repository. 
+1. Open a [new pull request] with `base: release-v1.0` and `compare: config-release-drafter`. This will add the configuration file for Release Drafter to this repository.
+
+## Finalizing releases
+
+It's important to be aware of the information what will be visible in that release. In the pre-release, the version and commit messages are visible.
+
+![image](https://user-images.githubusercontent.com/13326548/47883578-bdba7780-ddea-11e8-84b8-563e12f02ca6.png)
+
+### Semantic versioning
+
+Semantic versioning is a formal convention for specifying compatibility. It uses a three-part version number: **major version**; **minor version**; and **patch**.  Version numbers  convey meaning about the underlying code and what has been modified. For example, versioning could be handled as follows:
+
+| Code status  | Stage  | Rule  | Example version  |
+|---|---|---|---|
+| First release  | New product  | Start with 1.0.0  | 1.0.0  |
+| Backward compatible fix  | Patch release  | Increment the third digit  | 1.0.1  |
+| Backward compatible new feature  | Minor release  | Increment the middle digit and reset the last digit to zero  | 1.1.0  |
+| Breaking updates | Major release | Increment the first digit and reset the middle and last digits to zero | 2.0.0 |
+
+Check out this article on [Semantic versioning](https://semver.org/) to learn more.
+
+## Finalize the release
+
+Let's now change our recently automated release from _draft_ to _latest release_.
+
+### :keyboard: Activity: Finalize release
+
+1. Go to the [**Releases** page] for this repository.
+     - You can click the link above, or click the **Code** tab at the top of your repository. Then, find the navigation bar below the repository description, and click **1 release**.
+1. Click the **Edit** button next to your draft release.
+1. Using semantic versioning, then type `v1.0.0` as your release title.
+1. Include a description of the changes made in this branch.
+1. Click **Publish release**.
