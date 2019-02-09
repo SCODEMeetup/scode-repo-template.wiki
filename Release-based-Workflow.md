@@ -107,3 +107,20 @@ The pull request description should:
 - Propose a ship date
 
 Release branches are long lived, and can have several pull requests for feature changes. This is a common practice, and allows you to continue to ship code quickly without blockers. This will give our release a more detailed history.
+
+## Automating releases
+
+When our release branch is ready to be merged, we have two more steps to take.
+
+First, let's make sure that we're set up to document the version changes for the users.
+
+## Install and configure a GitHub app
+
+We'll be using the Release Drafter GitHub app to draft our release notes as pull requests are merged.
+
+The Release Drafter updates releases, so it requires write access to this repository. When you install the app, you **don't need to add it to your entire GitHub account. Only install it on this repository.** [Release Drafter](https://github.com/apps/release-drafter) doesn't work just out of the box. If you use this in the future, you'll need to add `.github/release-drafter.yml` to your repository. We'll take care of adding this in a separate PR.
+
+### :keyboard: Activity: Install the Release Drafter GitHub app
+
+1. Install the <a href="https://probot.github.io/apps/release-drafter/" target="_blank">Release Drafter GitHub app</a> to this repository **only**.
+1. Open a [new pull request] with `base: release-v1.0` and `compare: config-release-drafter`. This will add the configuration file for Release Drafter to this repository. 
