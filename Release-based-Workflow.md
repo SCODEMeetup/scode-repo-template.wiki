@@ -49,3 +49,19 @@ On GitHub, let's keep track of several related issues with a GitHub project boar
 1. Click **Create project**.
 
 > Note: After you create your project, you'll see that GitHub has created a few cards for you. You can keep these, or delete them.
+
+## Adding to the project
+
+Project boards have columns, and columns can contain cards. Cards can be existing issues or pull requests, or a stand-alone bit of Markdown text.
+
+Throughout the course, you can keep track of the issues and pull requests by adding them as cards to the project board.
+
+## Triage issues in a project
+
+Add this issue to your new project board.
+
+### :keyboard: Activity: Adding a project card
+
+1. Return to your [project].
+1. Above the project columns, click **Add cards**.
+1. Drag the **Organizing a release** card to your recently added "In Progress" column.
