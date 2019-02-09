@@ -105,3 +105,5 @@ The pull request description should:
 - Include a brief description of the pull request
 - Include a task list of expected features
 - Propose a ship date
+
+Release branches are long lived, and can have several pull requests for feature changes. This is a common practice, and allows you to continue to ship code quickly without blockers. This will give our release a more detailed history.
