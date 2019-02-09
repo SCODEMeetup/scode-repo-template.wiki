@@ -156,3 +156,10 @@ Let's now change our recently automated release from _draft_ to _latest release_
 1. Using semantic versioning, then type `v1.0.0` as your release title.
 1. Include a description of the changes made in this branch.
 1. Click **Publish release**.
+
+## Hotfixes
+"Hotfixes", or a quick fix to address a bug in software, are a normal part of development. Oftentimes you'll see application updates whose only description is "bug fixes".
+
+When bugs come up after you release a version, you'll need to address them.
+
+Create a branch(bug-fix), pull request, and suggested a fix. The suggested change will be merged into the master branch. Later we will `cherry-pick` the hotfix commits into the release branch.
