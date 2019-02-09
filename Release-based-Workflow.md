@@ -31,3 +31,21 @@ Before using a release based workflow for a larger release, let's create a tag a
 1. Give the release a title, like "First beta release". If you'd like, you could also give the release a short description.
 1. Select the checkbox next to **This is a pre-release**, since it is representing a beta version.
 1. Click **Publish release**
+
+## Organizing Releases
+
+Creating a release package on GitHub might be easy, but it's only a piece of the puzzle. Releases often involve prioritized bug fixes, feature releases, and assorted tasks. How do you make sure you're keeping track? What happens if you want to save the most exciting features for a larger update?
+
+## Create a project board
+
+On GitHub, let's keep track of several related issues with a GitHub project board.
+
+### :keyboard: Activity: Create a project board
+
+1. Navigate to the **Projects** tab of this repository.
+1. Click **Create a project**.
+1. Under **Project board name**, type "Release 1.0 tracker".
+1. In the **Template** dropdown, select **Automated kanban**.
+1. Click **Create project**.
+
+> Note: After you create your project, you'll see that GitHub has created a few cards for you. You can keep these, or delete them.
